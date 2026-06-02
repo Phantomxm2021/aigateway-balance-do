@@ -1,0 +1,183 @@
+
+--- 2026-06-02T08:57:17.423Z debug
+🪵  Writing logs to "/Users/nswells/Downloads/gemini-balance-do-main/wrangler-logs/wrangler-2026-06-02_08-57-17_340.log"
+---
+
+--- 2026-06-02T08:57:17.423Z debug
+.env file not found at "/Users/nswells/Downloads/gemini-balance-do-main/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-06-02T08:57:17.423Z debug
+.env file not found at "/Users/nswells/Downloads/gemini-balance-do-main/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-06-02T08:57:17.440Z log
+
+ ⛅️ wrangler 4.96.0
+───────────────────
+---
+
+--- 2026-06-02T08:57:17.442Z log
+Cloudflare agent skills are available for: Codex. Run wrangler in an interactive terminal to install them, or use `--install-skills` to install without prompting.
+---
+
+--- 2026-06-02T08:57:17.458Z debug
+Error sending metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at Object.sendCommandEvent (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67212:11)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:184825:20
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at run (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:74034:61)
+    at Object.handler (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:184784:13) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.464Z debug
+Running autoconfig detection in /Users/nswells/Downloads/gemini-balance-do-main...
+---
+
+--- 2026-06-02T08:57:17.464Z debug
+Error sending adhoc metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67177:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.465Z debug
+Error sending adhoc metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67177:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.465Z debug
+Error sending adhoc metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67177:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.465Z debug
+Error sending adhoc metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67177:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.489Z log
+Total Upload: 154.45 KiB / gzip: 35.98 KiB
+---
+
+--- 2026-06-02T08:57:17.490Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2026-06-02T08:57:17.491Z log
+Binding                                                                          Resource                  
+---
+
+--- 2026-06-02T08:57:17.491Z log
+env.LOAD_BALANCER (LoadBalancer)                                                 Durable Object            
+---
+
+--- 2026-06-02T08:57:17.491Z log
+env.AUTH_KEY ("ajielu")                                                          Environment Variable      
+---
+
+--- 2026-06-02T08:57:17.491Z log
+env.HOME_ACCESS_KEY ("7b18e536c27ab304266db3220b8e000db8fbb...")                 Environment Variable      
+---
+
+--- 2026-06-02T08:57:17.491Z log
+env.FORWARD_CLIENT_KEY_ENABLED (false)                                           Environment Variable      
+---
+
+--- 2026-06-02T08:57:17.491Z log
+env.OPENAI_BASE_URL ("https://api.openai.com")                                   Environment Variable      
+---
+
+--- 2026-06-02T08:57:17.491Z log
+
+---
+
+--- 2026-06-02T08:57:17.491Z log
+--dry-run: exiting now.
+---
+
+--- 2026-06-02T08:57:17.491Z debug
+Error sending metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at Object.sendCommandEvent (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67212:11)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:184843:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async Object.handler (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:184784:7) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
+
+--- 2026-06-02T08:57:17.491Z debug
+Error sending adhoc metrics event Error: EPERM: operation not permitted, mkdir '/Users/nswells/Library/Preferences/.wrangler'
+    at Object.mkdirSync (node:fs:1334:26)
+    at writeMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67060:7)
+    at getDeviceId (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67095:5)
+    at getMetricsConfig (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67028:20)
+    at dispatch2 (/Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67226:27)
+    at /Users/nswells/Downloads/gemini-balance-do-main/node_modules/wrangler/wrangler-dist/cli.js:67177:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'mkdir',
+  path: '/Users/nswells/Library/Preferences/.wrangler'
+}
+---
